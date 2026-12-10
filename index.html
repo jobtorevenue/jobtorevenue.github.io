@@ -242,6 +242,27 @@ section h2{font-size:clamp(26px,3vw,34px);margin-bottom:14px}
   </div>
 </section>
 
+<style>
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 40px;margin:0}
+.faq dt{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;font-size:18px;padding-top:12px;border-top:1px solid var(--rule)}
+.faq dd{margin:4px 0 0}
+.faq div{min-width:0}
+@media (max-width:760px){.faq{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Questions agencies ask</h2>
+    <dl class="faq">
+      <div><dt>Can't we build this ourselves with Zapier or AI?</dt><dd>You can. The hard parts are not the first version. They are matching Jobber clients to existing GHL contacts without duplicates, keeping your lead source intact, and fixing things when Jobber or GHL change. You are paying for a setup that already handles those, and for someone who watches it.</dd></div>
+      <div><dt>There are connector apps. Why pay for this?</dt><dd>Connector apps copy records across. They do not build the pipeline, tag stale quotes or send a weekly revenue report under your brand. If a plain record copy is all you need, a connector app is cheaper, and I will tell you so.</dd></div>
+      <div><dt>Is my client's data safe?</dt><dd>No passwords change hands. GHL access is a token you create and can delete. Jobber access goes through Jobber's own connect screen, and the account owner can disconnect it at any time. Either one switches the sync off.</dd></div>
+      <div><dt>Why $297 for the first three?</dt><dd>I want three working installs I can describe to the next agency, without naming you or your client. That is the trade: a lower price now, and you pay only after it works.</dd></div>
+      <div><dt>What should we charge our client?</dt><dd>That is your call. Some agencies fold it into the retainer as revenue reporting, others charge a setup fee. Either way, your client only ever sees your brand.</dd></div>
+      <div><dt>Do you work with Housecall Pro or ServiceTitan?</dt><dd>Jobber is the main focus. Housecall Pro is quoted separately. ServiceTitan is out of scope for now.</dd></div>
+    </dl>
+  </div>
+</section>
+
 <footer class="band foot">
   <div class="wrap">
     <h2>Ayan Sukhera</h2>
