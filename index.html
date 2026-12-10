@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job-to-Revenue Sync: Jobber to GoHighLevel for agencies</title>
+<meta name="description" content="White-label setup for marketing agencies: Jobber quotes, jobs and paid invoices move the GoHighLevel pipeline, plus a weekly revenue-by-lead-source report under your brand.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Job-to-Revenue Sync: Jobber to GoHighLevel for agencies">
+<meta property="og:url" content="https://jobtorevenue.github.io/">
+<meta property="og:image" content="https://jobtorevenue.github.io/poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jobtorevenue.github.io/">
+<meta property="og:description" content="White-label setup for marketing agencies: Jobber quotes, jobs and paid invoices move the GoHighLevel pipeline, plus a weekly revenue-by-lead-source report under your brand.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%2300463c%22/%3E%3Cpath d=%22M8 17l5 5 11-12%22 stroke=%22%23e6f5c8%22 stroke-width=%223.5%22 fill=%22none%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1715);--ink:light-dark(#10201c,#e8f0ec);--mute:light-dark(#4d5f5a,#a9bab4);--rule:light-dark(#dfe6e3,#25332f);--g:#00463c;--g2:light-dark(#00463c,#7fd1b9);--lime:#e6f5c8;--coral:#ff6f59;--panel:light-dark(#f4f8f6,#16211e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--g);color:#fff}
+.hero h1{font-size:clamp(32px,5vw,52px);max-width:16em;text-wrap:balance}
+.hero p.lede{font-size:clamp(17px,1.6vw,19px);max-width:44em;color:#d6ebe3;margin:16px 0 0}
+.for{display:inline-block;margin:0 0 14px;color:var(--lime);font-weight:600}
+.route{margin-top:clamp(24px,3vw,40px);display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:18px;align-items:stretch}
+.feed{background:#0b5a4d;border-radius:12px;padding:16px}
+.feed h3{font-size:15px;color:var(--lime);margin-bottom:10px}
+.feed ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.feed li{background:#0f6b5c;border-radius:8px;padding:7px 10px;font-size:14px;color:#eaf6f1}
+.board{background:#063d34;border-radius:12px;padding:16px;position:relative}
+.board h3{font-size:15px;color:var(--lime);margin-bottom:12px}
+.stages{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;position:relative}
+.st{background:#0b5a4d;border-radius:10px;padding:10px;min-height:150px;display:flex;flex-direction:column;gap:8px}
+.st b{font-size:13px;font-weight:600;color:#cfe9df;line-height:1.3}
+@media (max-width:1100px){.st b{min-height:2.6em}}
+.st.paid{background:#e6f5c8;color:#10201c}.st.paid b{color:#00463c}
+.card{background:#fff;color:#10201c;border-radius:8px;padding:8px 9px;font-size:13px;line-height:1.35;box-shadow:0 1px 0 rgba(0,0,0,.15)}
+.card .v{font-weight:600;white-space:nowrap}
+.card.ghost{opacity:.35}
+.card.move{position:relative;z-index:2}
+.slot{min-height:52px;border:1px dashed rgba(230,245,200,.25);border-radius:8px}
+.st.paid .slot{border-color:rgba(0,70,60,.3)}
+.card.move{animation:hop 9s ease-in-out infinite}
+@keyframes hop{0%,14%{transform:translateX(0)}20%,34%{transform:translateX(calc(100% + 30px))}40%,54%{transform:translateX(calc(200% + 60px))}60%,74%{transform:translateX(calc(300% + 90px))}80%,100%{transform:translateX(calc(400% + 120px))}}
+.sample{margin-top:10px;font-size:13px;color:#a7cfc2}
+@media (max-width:760px){.route{grid-template-columns:minmax(0,1fr)}.feed ul{grid-template-columns:repeat(auto-fit,minmax(9em,1fr))}}
+@media (max-width:600px){.stages{grid-template-columns:minmax(0,1fr)}.st{min-height:0}.card.move{animation:none}.st .card.ghost,.slot{display:none}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <p class="for">For marketing agencies whose home service clients run Jobber next to GoHighLevel</p>
+    <h1>Show your clients paid revenue by lead source, every week, under your brand</h1>
+    <p class="lede">Every Monday you get a short report of the paid jobs each lead source brought in, ready to send under your own name. Behind it, your client's Jobber quotes, jobs and paid invoices land in their GHL pipeline on their own.</p>
+    <div class="route" aria-label="How a Jobber event moves a card through the GHL pipeline">
+      <div class="feed">
+        <h3>Jobber events</h3>
+        <ul><li>Quote sent</li><li>Quote approved</li><li>Job scheduled</li><li>Job completed</li><li>Invoice paid</li></ul>
+      </div>
+      <div class="board">
+        <h3>GoHighLevel pipeline: Jobs</h3>
+        <div class="stages">
+          <div class="st"><b>Quote Sent</b><div class="card move">Water heater swap<br><span class="v">$2,400</span></div><div class="card ghost">Drain repair<br><span class="v">$380</span></div></div>
+          <div class="st"><b>Quote Approved</b><div class="slot" aria-hidden="true"></div><div class="card ghost">Sump pump<br><span class="v">$1,150</span></div></div>
+          <div class="st"><b>Job Scheduled</b><div class="slot" aria-hidden="true"></div><div class="card ghost">Repipe, kitchen<br><span class="v">$3,800</span></div></div>
+          <div class="st"><b>Job Completed</b><div class="slot" aria-hidden="true"></div></div>
+          <div class="st paid"><b>Paid (won)</b><div class="slot" aria-hidden="true"></div><div class="card ghost">Leak fix<br><span class="v">$420</span></div></div>
+        </div>
+        <p class="sample">Sample data from the demo: a made-up plumbing company.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+.demo{background:var(--panel)}
+.demo .wrap{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center}
+.demo video{width:100%;height:auto;border-radius:10px;background:#0b1a33;display:block}
+.demo h2{font-size:clamp(24px,2.6vw,30px);margin-bottom:10px}
+@media (max-width:760px){.demo .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band demo" id="demo">
+  <div class="wrap">
+    <video src="demo.mp4" poster="poster.jpg" controls preload="metadata" playsinline aria-label="90-second demo of Jobber events moving a card through the GoHighLevel pipeline"></video>
+    <div>
+      <h2>See it work in 90 seconds</h2>
+      <p>A quote is sent and approved, the job is completed and the invoice is paid. The card moves on its own, the contact gets its tags and notes, stale quotes are flagged, and Monday's report adds it up.</p>
+      <p class="note">Recorded on a test setup with sample data. No sound.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,56px)}
+@media (max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+section h2{font-size:clamp(26px,3vw,34px);margin-bottom:14px}
+.probs{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.probs li{border-left:4px solid var(--coral);padding:4px 0 4px 14px}
+.note{color:var(--mute);font-size:15px}
+</style>
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <h2>Leads live in GHL. The money lives in Jobber.</h2>
+      <p>So when a client asks what the ads actually brought in, there is no clean answer. GHL's built-in Jobber integration only syncs contacts. Quotes, jobs and invoices do not come across.</p>
+    </div>
+    <ul class="probs">
+      <li>You can show leads, but not paid work, and clients start to question the retainer.</li>
+      <li>Review requests go out before the job is done.</li>
+      <li>Quote chasers go to people who already said yes.</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.inc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 32px;counter-reset:i}
+.inc li{padding-top:12px;border-top:1px solid var(--rule)}
+.inc b{display:block;font-family:"Inter Tight",Inter,sans-serif;font-size:18px;margin-bottom:2px}
+.tags code{background:var(--panel);border-radius:5px;padding:1px 6px;font-size:14px;white-space:nowrap}
+@media (max-width:760px){.inc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>What you get</h2>
+    <ul class="inc">
+      <li><b>Jobber to GHL sync</b>Quote sent, quote approved, job scheduled, job completed and invoice paid update GHL shortly after they happen.</li>
+      <li><b>No duplicate contacts</b>Each person is matched to the existing contact by email or phone. Your lead source and tags are never overwritten.</li>
+      <li><b>A 5-stage pipeline</b>Values come from the quote, then the paid invoice. Paid cards are marked won. Cards never move backwards.</li>
+      <li><b>Contact fields</b>Last job date, lifetime paid revenue and a link to the client in Jobber.</li>
+      <li class="tags"><b>Tags your own workflows can use</b><code>quote_sent</code> <code>quote_approved</code> <code>job_completed</code> <code>invoice_paid</code> <code>quote_followup_due</code>. You keep full control of the messages.</li>
+      <li><b>Daily stale quote check</b>Quotes with no answer after 3 days, or the number you choose, get tagged for follow-up.</li>
+      <li><b>Weekly revenue report</b>By lead source, with your logo and name. It says nothing about who built it.</li>
+      <li><b>Error alerts and a run log</b>A problem shows up the same day, not at month end.</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.rep{background:var(--panel);border-radius:14px;padding:clamp(18px,3vw,32px)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:14px;margin:6px 0 22px}
+.figs div{border-top:3px solid var(--g2);padding-top:8px}
+.figs span{display:block;font-size:14px;color:var(--mute)}
+.figs strong{font-family:"Inter Tight",Inter,sans-serif;font-size:clamp(26px,3vw,34px);white-space:nowrap}
+.bars{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 5.5em;gap:12px;align-items:center;font-size:15px}
+.track{height:22px;background:color-mix(in srgb,var(--g2) 12%,transparent);border-radius:4px;overflow:hidden}
+.fill{height:100%;background:var(--g2);border-radius:4px}
+.row .amt{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.stale{margin:18px 0 0;padding:10px 14px;border-left:4px solid var(--coral);background:var(--bg);border-radius:4px;font-size:15px}
+@media (max-width:520px){.row{grid-template-columns:minmax(0,1fr) 5.5em}.row .track{grid-column:1 / -1;grid-row:2}}
+</style>
+<section class="band" style="padding-top:0">
+  <div class="wrap rep">
+    <h2>Monday's report: Northside Plumbing earned most from Local Services Ads</h2>
+    <p class="note">Sample report from the demo data, last 30 days. Your client's report looks like this with your logo.</p>
+    <div class="figs">
+      <div><span>Paid revenue</span><strong>$15,150</strong></div>
+      <div><span>Quotes sent</span><strong>18</strong></div>
+      <div><span>Quote-to-job rate</span><strong>61%</strong></div>
+      <div><span>Stale quotes</span><strong>4</strong></div>
+    </div>
+    <div class="bars" id="bars"></div>
+    <p class="stale">4 quotes have waited more than 3 days for an answer. They are tagged for follow-up.</p>
+  </div>
+</section>
+
+<style>
+.price{width:100%;border-collapse:collapse;font-size:16px}
+.price td{padding:12px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.price td:last-child{text-align:right;font-weight:600;white-space:nowrap;padding-left:16px}
+.price tr.hl td{font-size:18px}
+.price tr.hl td:last-child{color:var(--g2)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.steps li{padding-left:14px;border-left:3px solid var(--g2)}
+</style>
+<section class="band" style="padding-top:0">
+  <div class="wrap two">
+    <div>
+      <h2>Price</h2>
+      <table class="price">
+        <tr class="hl"><td>First client install for the first 3 agencies. Nothing up front: you pay once live Jobber events are syncing on your client's account.</td><td>$297</td></tr>
+        <tr><td>First client install, standard price</td><td>$500</td></tr>
+        <tr><td>Each extra client on the same setup</td><td>$197</td></tr>
+        <tr><td>Optional monitoring and weekly revenue report: alerts watched, GHL token rotated every 90 days, fixes when Jobber or GHL change something. First month free.</td><td>$49 / client / month</td></tr>
+      </table>
+      <p class="note">First 3 agencies: no deposit, one payment after the sync works. After that: 50% to start, 50% at handover. Payment by Payoneer request (card or bank transfer), or as an Upwork contract if you prefer escrow.</p>
+    </div>
+    <div>
+      <h2>Timeline</h2>
+      <p><strong>7 calendar days from the day I have all access.</strong> Day 1 is an access check. If Jobber access turns out to be blocked for this client, I stop there and refund any deposit in full.</p>
+      <h2 style="margin-top:26px">What I need from you</h2>
+      <ul class="steps">
+        <li><strong>GHL:</strong> a Private Integration Token for the client sub-account. No logins.</li>
+        <li><strong>Jobber:</strong> the client's account owner clicks one connect link. No password is shared.</li>
+        <li><strong>Report:</strong> who receives it, your logo, how you name lead sources.</li>
+        <li><strong>Where it runs:</strong> your own n8n if you have one, otherwise a small private server. Never a home computer.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.out{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.out li{padding-left:14px;border-left:3px solid var(--rule)}
+.foot{background:var(--g);color:#fff}
+.foot a{color:var(--lime);font-weight:600}
+.foot p{margin:6px 0 0;color:#d6ebe3;max-width:50em}
+</style>
+<section class="band" style="padding-top:0">
+  <div class="wrap two">
+    <div>
+      <h2>Guarantee</h2>
+      <ul class="steps">
+        <li>2 rounds of changes within 14 days of handover: stage names, field mapping, report layout.</li>
+        <li>If live Jobber events are not syncing end to end within 14 days of complete access, you get a full refund of what you paid. Complete access means the GHL token and the Jobber connect click are both done.</li>
+        <li>30 days of bug fixes after handover. After that, the monitoring plan or a quote per fix.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Out of scope</h2>
+      <ul class="out">
+        <li>ServiceTitan. Housecall Pro is quoted separately, and only on its MAX plan.</li>
+        <li>Writing back into Jobber, such as creating quotes or jobs from GHL.</li>
+        <li>SMS or email copy, A2P registration, GHL workflows beyond the trigger tags.</li>
+        <li>Snapshots, websites, ads and AI agents.</li>
+        <li>Old history. The sync starts on install day. Older data can be quoted separately.</li>
+        <li>Any contact with your client. You front everything.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer class="band foot">
+  <div class="wrap">
+    <h2>Ayan Sukhera</h2>
+    <p>12 years in automation: Python first, then n8n, Make and GoHighLevel. White-label only. I work with agencies, not directly with contractors, so I never compete with you for your clients.</p>
+    <p>Want this for one of your clients? Message me on LinkedIn: <a href="https://www.linkedin.com/in/ayan-sukhera/">linkedin.com/in/ayan-sukhera</a></p>
+  </div>
+</footer>
+
+<script>
+{
+  const mv=document.querySelector('.card.move');
+  const sync=()=>{if(!mv)return;const h=mv.offsetHeight;document.querySelectorAll('.slot').forEach(s=>{s.style.height=h+'px';});};
+  sync();addEventListener('resize',sync);if(document.fonts)document.fonts.ready.then(sync);
+}
+{
+  const data=[["Local Services Ads",6850],["Google Business Profile",3800],["Google Ads",2930],["Referral",1150],["Facebook",420]];
+  const max=Math.max(...data.map(d=>d[1]));
+  const fmt=n=>"$"+n.toLocaleString("en-US");
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  document.getElementById("bars").innerHTML=data.map(([k,v])=>`<div class="row"><span>${esc(k)}</span><div class="track"><div class="fill" style="width:${(v/max*100).toFixed(1)}%"></div></div><span class="amt">${fmt(v)}</span></div>`).join("");
+}
+</script>
+</body>
+</html>
